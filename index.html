@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Amazing IT Doctors</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 900px;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(10px);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #ffd86f, #ff9f43);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p.subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      color: #e0e0e0;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 30px;
+      border-radius: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .card h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #ffd86f;
+    }
+
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #f0f0f0;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #cccccc;
+    }
+
+    .heart {
+      color: #ff6b6b;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>We Love Our IT Legends</h1>
+    <p class="subtitle">
+      A small website with big appreciation for the best IT doctors and engineers.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h2>Dr. Eshghan</h2>
+        <p>
+          Dr. Eshghan is an incredible IT doctor whose knowledge, dedication,
+          and passion for technology inspire everyone around him. His guidance
+          makes complex concepts feel simple and exciting.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Engineer Mahmood</h2>
+        <p>
+          Engineer Mahmood is truly one of the best IT minds out there. With
+          creativity, precision, and deep technical expertise, he turns ideas
+          into powerful solutions and motivates us to aim higher.
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      Made with <span class="heart">❤</span> for the best IT doctors ever
+    </footer>
+  </div>
+</body>
+</html>
